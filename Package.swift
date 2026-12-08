@@ -8,7 +8,7 @@ let package = Package(
     .library(name: "VungleAdapter", targets: ["VungleAdapter"]),
   ],
   dependencies: [
-    .package(url: "https://github.com/Vungle/VungleAdsSDK-SwiftPackageManager", exact: "7.8.0"),
+    .package(url: "https://github.com/Vungle/VungleAdsSDK-SwiftPackageManager", exact: "7.8.1"),
     .package(url: "https://github.com/ironsource-mobile/LevelPlay-Swift-Package", "9.2.0"..<"10.0.0"),
   ],
   targets: [
@@ -22,8 +22,8 @@ let package = Package(
     ),
     .binaryTarget(
       name: "VungleAdapterSDK",
-      url: "https://raw.githubusercontent.com/ironsource-mobile/iOS-adapters/master/vungle-adapter/5.17.0/ISVungleAdapter5.17.0.zip",
-      checksum: "fafff95aad00c005edbcda4f91e9e5d472d4b8c8fda66aadb32b787cae1fa9e2"
+      url: "https://raw.githubusercontent.com/ironsource-mobile/iOS-adapters/master/vungle-adapter/5.18.0/ISVungleAdapter5.18.0.zip",
+      checksum: "f4b346184fb535a48639b2e2741f85da31e666412986ef5820775e0684489d5b"
     )
   ]
 )
